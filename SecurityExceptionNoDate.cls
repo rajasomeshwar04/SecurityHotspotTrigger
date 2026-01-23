@@ -1,0 +1,5 @@
+class changedToException {
+  protected string asdf() {
+    Blob encrypted = Crypto.encrypt('AES128', key, exampleIv, data);
+  }
+} 
